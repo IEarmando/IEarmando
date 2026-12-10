@@ -1,16 +1,16 @@
 ## 👨‍💻 DevOps | Internet Technology Engineer
-### 🏢 Data Center Team Member at Universidad de Colima
+### 🏢 Data Center & DevOps Team Member at Universidad de Colima
 
 ### About Me
 
 I'm an Internet Technologies Engineer specializing in DevOps and Infrastructure Engineering.
 
-Currently part of the DevOps team at the Data Center of Universidad de Colima, working on infrastructure modernization, CI/CD automation, container orchestration, and observability.
+Currently part of the DevOps team within the IT Systems Department at Universidad de Colima's Data Center, working on infrastructure modernization, CI/CD automation, container orchestration, Infrastructure as Code, and observability.
 
 **Areas of Interest:**
 - DevOps & CI/CD Automation
 - Kubernetes & Containerization
-- Infrastructure as Code (Terraform)
+- Infrastructure as Code
 - Cloud Infrastructure (AWS)
 - Monitoring & Observability
 
