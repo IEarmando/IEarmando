@@ -7,3 +7,13 @@
 
 ## 🤝 Connect with Me:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aj__escalera) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armando-jersain-ibarra-escalera-6ba075256/) 
+
+## 📊 GitHub Stats:
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IEarmando&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" alt="IEarmando's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IEarmando&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Top Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=IEarmando&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
