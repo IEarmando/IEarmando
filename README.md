@@ -18,3 +18,7 @@ My technical interests include Kubernetes, Docker, Ansible, Terraform, CI/CD pip
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=IEarmando&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" alt="IEarmando's GitHub stats" height="165" />
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=IEarmando&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Top Languages" height="165" />
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=IEarmando&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
